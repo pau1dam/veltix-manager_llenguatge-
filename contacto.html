@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Datos de contacto y formulario de Veltix Manager.">
+    <title>Contacto - Veltix Manager</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header>
+        <a class="logo" href="index.html">Veltix Manager</a>
+        <p class="eslogan">Maneja tu vida</p>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="faq.html">Preguntas frecuentes</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+                <li><a href="formulario.html">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <h1>Contacto</h1>
+        <p>Si tienes dudas sobre nuestros productos o necesitas asesoramiento deportivo, escríbenos:</p>
+        <p><strong>Correo electrónico:</strong> contacto@veltixmanager.com</p>
+        <p><strong>Teléfono:</strong> +34 900 123 456</p>
+
+        <h2>Formulario de contacto</h2>
+        <form action="contacto.html" method="get">
+            <p>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </p>
+            <p>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+            </p>
+            <p>
+                <label for="motivo">Motivo de la consulta</label>
+                <select id="motivo" name="motivo" required>
+                    <option value="">Elige una opción</option>
+                    <option value="producto">Duda sobre un producto</option>
+                    <option value="pedido">Pregunta sobre un pedido</option>
+                    <option value="otro">Otro motivo</option>
+                </select>
+            </p>
+            <p>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </p>
+            <p class="check">
+                <input type="checkbox" id="privacidad" name="privacidad" required>
+                <label for="privacidad">Acepto el tratamiento de mis datos para responder a mi consulta.</label>
+            </p>
+            <button type="submit">Enviar</button>
+        </form>
+        <p><small>Esta es una versión académica: el navegador comprueba los campos, pero el mensaje no se envía a ninguna tienda real.</small></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Veltix Manager - Proyecto académico del módulo LMSGI (tienda ficticia).</p>
+        <p><a href="contacto.html">Contacto</a> | <a href="index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>

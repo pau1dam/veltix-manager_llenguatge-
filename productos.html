@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de productos deportivos de Veltix Manager con precios y comparativa.">
+    <title>Catálogo de productos - Veltix Manager</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header>
+        <a class="logo" href="index.html">Veltix Manager</a>
+        <p class="eslogan">Maneja tu vida</p>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" aria-current="page">Productos</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="faq.html">Preguntas frecuentes</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="formulario.html">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <h1>Catálogo de productos deportivos</h1>
+        <p>Estos son algunos de nuestros artículos. Los precios son de ejemplo, porque la tienda es ficticia.</p>
+
+        <h2>Calzado</h2>
+        <ul class="productos">
+            <li class="producto">
+                <h3>Zapatillas Running Pro</h3>
+                <img src="img/Zapatillas.jpg" width="225" height="225" alt="Zapatilla deportiva negra con detalles azules, cordones, tira de velcro y suela blanca.">
+                <p>Calzado ligero para corredores.</p>
+                <p class="precio">89,99 €</p>
+                <a href="detalle.html">Ver detalles</a>
+            </li>
+        </ul>
+
+        <h2>Accesorios</h2>
+        <ul class="productos">
+            <li class="producto">
+                <h3>Raqueta de Pádel Carbon</h3>
+                <p>Máxima potencia y control en cada golpe.</p>
+                <p class="precio">129,90 €</p>
+            </li>
+            <li class="producto">
+                <h3>Mochila Térmica Deportiva</h3>
+                <p>Ideal para llevar todo tu material ordenado.</p>
+                <p class="precio">34,95 €</p>
+            </li>
+        </ul>
+
+        <h2>Comparativa de productos</h2>
+        <div class="tabla-scroll">
+            <table>
+                <caption>Comparativa de los productos del catálogo</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Categoría</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Uso recomendado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Zapatillas Running Pro</th>
+                        <td>Calzado</td>
+                        <td>89,99 €</td>
+                        <td>Correr en asfalto</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Raqueta de Pádel Carbon</th>
+                        <td>Accesorios</td>
+                        <td>129,90 €</td>
+                        <td>Jugar al pádel</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Mochila Térmica Deportiva</th>
+                        <td>Accesorios</td>
+                        <td>34,95 €</td>
+                        <td>Llevar el material al entrenamiento</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="stock">Stock por tienda</h2>
+        <p>Unidades disponibles en cada tienda. La última fila y la última columna muestran los totales. <a href="#explicacion">Ir a la explicación de la tabla</a></p>
+        <div class="tabla-scroll">
+            <table>
+                <caption>Unidades disponibles por tienda y categoría</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Tienda</th>
+                        <th scope="col">Calzado</th>
+                        <th scope="col">Ropa</th>
+                        <th scope="col">Accesorios</th>
+                        <th scope="col">Total por tienda</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Valencia centro</th><td>35</td><td>28</td><td>42</td><td>105</td></tr>
+                    <tr><th scope="row">Valencia norte</th><td>25</td><td>32</td><td>18</td><td>75</td></tr>
+                    <tr><th scope="row">Valencia sur</th><td>20</td><td>15</td><td>30</td><td>65</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><th scope="row">Total por categoría</th><td>80</td><td>75</td><td>90</td><td>245</td></tr>
+                </tfoot>
+            </table>
+        </div>
+        <section id="explicacion">
+            <h3>Cómo interpretar la tabla</h3>
+            <p>Los encabezados de columna indican la categoría y los de fila indican la tienda. Por ejemplo, Valencia centro tiene 35 unidades de calzado. Los datos son ficticios y solo sirven como ejemplo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Veltix Manager - Proyecto académico del módulo LMSGI (tienda ficticia).</p>
+        <p><a href="contacto.html">Contacto</a> | <a href="index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>
