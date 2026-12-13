@@ -1,0 +1,36 @@
+/* Borrador 1: primeras variables (antes de adaptarlas a la paleta de Veltix) */
+:root {
+    --color-primary: #0066cc;
+    --color-secondary: #ff6600;
+    --color-bg: #ffffff;
+    --color-text: #333333;
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+    --font-size-base: 1rem;
+    --line-height-base: 1.5;
+    --border-radius: 4px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-base);
+}
+
+button {
+    background-color: var(--color-primary);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius);
+}
+
+.card {
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
+}
