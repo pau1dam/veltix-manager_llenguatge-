@@ -1,1 +1,0 @@
-# veltix-manager_llenguatge-
