@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía de los componentes de Veltix Manager (botón, tarjeta e insignia) y sus estados.">
+    <title>Guía de componentes - Veltix Manager</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header>
+        <a class="logo" href="../index.html">Veltix Manager</a>
+        <p class="eslogan">Guía de componentes (documentación, no forma parte del menú)</p>
+    </header>
+
+    <main id="contenido">
+        <h1>Componentes y estados</h1>
+        <p>Cada componente guarda su estado en el atributo <code>data-state</code>. Para probarlo, abre las herramientas de desarrollo, selecciona un componente y cambia el valor del atributo: el aspecto cambia al momento. También se puede recorrer toda la página con la tecla Tab.</p>
+        <p><small>El estado <code>hover</code> escrito a mano sirve para verlo siempre; el hover real aparece al pasar el ratón por encima de un componente en estado <code>default</code>.</small></p>
+
+        <h2 id="botones">Botones</h2>
+        <div class="tabla-scroll">
+            <table>
+                <caption>Estados del botón</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Estado (<code>data-state</code>)</th>
+                        <th scope="col">Botón principal</th>
+                        <th scope="col">Botón de contorno (<code>data-variant="outline"</code>)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">default</th>
+                        <td><button type="button" class="btn" data-state="default">Normal</button></td>
+                        <td><button type="button" class="btn" data-variant="outline" data-state="default">Normal</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">hover</th>
+                        <td><button type="button" class="btn" data-state="hover">Hover</button></td>
+                        <td><button type="button" class="btn" data-variant="outline" data-state="hover">Hover</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">active</th>
+                        <td><button type="button" class="btn" data-state="active">Pulsado</button></td>
+                        <td><button type="button" class="btn" data-variant="outline" data-state="active">Pulsado</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">disabled</th>
+                        <td><button type="button" class="btn" data-state="disabled" disabled>Deshabilitado</button></td>
+                        <td><button type="button" class="btn" data-variant="outline" data-state="disabled" disabled>Deshabilitado</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="tarjetas">Tarjetas</h2>
+        <ul class="productos">
+            <li class="card" data-state="default">
+                <h3>Default</h3>
+                <p>Estado normal.</p>
+                <a href="../detalle.html">Enlace de la tarjeta</a>
+            </li>
+            <li class="card" data-state="hover">
+                <h3>Hover</h3>
+                <p>Borde verde y sombra.</p>
+                <a href="../detalle.html">Enlace de la tarjeta</a>
+            </li>
+            <li class="card" data-state="active">
+                <h3>Active</h3>
+                <p>Tarjeta seleccionada.</p>
+                <a href="../detalle.html">Enlace de la tarjeta</a>
+            </li>
+            <li class="card" data-state="disabled">
+                <h3>Disabled</h3>
+                <p>Tarjeta no disponible.</p>
+                <button type="button" class="btn" data-state="disabled" disabled>Sin stock</button>
+            </li>
+        </ul>
+
+        <h2 id="insignias">Insignias</h2>
+        <p>
+            <span class="badge" data-state="default">Oferta</span>
+            <span class="badge" data-state="active">Novedad</span>
+            <span class="badge" data-state="disabled">Agotado</span>
+        </p>
+        <p><small>Las insignias no son interactivas, por eso solo tienen los estados default, active y disabled.</small></p>
+
+        <h2 id="teclado">Prueba con el teclado</h2>
+        <p>Pulsa Tab: el foco debe verse siempre con un borde naranja y debe saltarse los botones deshabilitados.</p>
+        <p>
+            <a href="../index.html">Enlace normal</a>
+            <button type="button" class="btn" data-state="default">Botón 1</button>
+            <button type="button" class="btn" data-variant="outline" data-state="default">Botón 2</button>
+            <button type="button" class="btn" data-state="disabled" disabled>Botón deshabilitado</button>
+            <button type="button" class="btn" data-state="default">Botón 3</button>
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Veltix Manager - Proyecto académico del módulo LMSGI (tienda ficticia).</p>
+    </footer>
+</body>
+</html>
